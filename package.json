@@ -1,0 +1,21 @@
+{
+  "name": "nfce-scraper",
+  "version": "0.1.0",
+  "description": "API de scraping de NFC-e — arquitetura modular por estado",
+  "module": "src/server.ts",
+  "type": "module",
+  "scripts": {
+    "start": "bun src/server.ts",
+    "dev": "DEBUG=true bun --watch src/server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@elysiajs/openapi": "^1.4.15",
+    "elysia": "^1.4.28",
+    "playwright": "^1.48.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.5.0"
+  }
+}
